@@ -47,11 +47,11 @@ def main():
     print("Security Score:", score, "/ 5")
 
     if score == 5:
-        print("Password Strength: STRONG ✅")
+        print("Password Strength: STRONG ")
     elif score >= 3:
-        print("Password Strength: MEDIUM ⚠️")
+        print("Password Strength: MEDIUM ")
     else:
-        print("Password Strength: WEAK ❌")
+        print("Password Strength: WEAK ")
 
     if feedback:
         print("\nSuggestions:")
